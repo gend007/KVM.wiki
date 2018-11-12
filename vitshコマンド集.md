@@ -38,4 +38,3 @@ virt-install \
   --disk size=50 \
   --cdrom /home/gend/Windows7_HP_JA_DVD.ISO
 ```
-```
