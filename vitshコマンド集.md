@@ -38,3 +38,11 @@ virt-install \
   --disk size=50 \
   --cdrom /home/gend/Windows7_HP_JA_DVD.ISO
 ```
+
+<br><br>
+
+
+#### 仮想ディスク作成
+```
+qemu-img create -f raw test.img 20G
+```
