@@ -46,3 +46,22 @@ virt-install \
 ```
 qemu-img create -f raw test.img 20G
 ```
+
+
+<br><br>
+
+
+#### ゲストOS削除
+```
+（virsh 管理対象から外す）
+virsh undefine centos7
+
+（pool 名を確認）
+virsh pool-list --all
+
+（pool に紐づくデバイスを確認）
+virsh vol-list defult
+
+（pool に紐づくデバイスを削除）
+virsh vol-delete --pool defult centos7.img
+
