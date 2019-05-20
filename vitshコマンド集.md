@@ -5,7 +5,7 @@
 virt-install \
 --name sentos7 \
 --ram 4096 \
---disk size=30 \
+--disk path=/home/kvm/images/sentos7.img,size=30 \ \
 --vcpus 2 \
 --os-type linux \
 --os-variant rhel7 \
@@ -35,7 +35,7 @@ virt-install \
   --vnclisten=0.0.0.0 \
   --keymap=ja \
   --noautoconsole \
-  --disk size=50 \
+  --disk path=/home/kvm/images/win7_02.img,size=50 \
   --cdrom /home/gend/Windows7_HP_JA_DVD.ISO
 ```
 
