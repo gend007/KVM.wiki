@@ -5,7 +5,7 @@
 virt-install \
 --name sentos7 \
 --ram 4096 \
---disk path=/home/kvm/images/sentos7.img,size=30 \ \
+--disk path=/home/kvm/images/sentos7.img,size=30 \
 --vcpus 2 \
 --os-type linux \
 --os-variant rhel7 \
